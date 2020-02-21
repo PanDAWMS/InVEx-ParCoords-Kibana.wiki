@@ -2,13 +2,16 @@
 
 ### Contents:
 1. [Install NVM](#1-install-nvm)
-1. [Install NVM](#1-install-nvm)
-1. [Install NVM](#1-install-nvm)
+1. [Install yarn](#2-install-yarn)
+1. [Download Kibana sources](#3-download-kibana-sources)
+1. [Download plugin sources](#4-download-plugin-sources)
+1. [Install dependencies](#5-install-dependencies)
+1. [Launch ElasticSearch and Kibana](#6-launch-elasticsearch-and-kibana)
 
 _note: this guide was tested on Debian installation. It may or may not work for other Linux distributions or other operation systems._
 
 -----
-## Setting up Kibana Plugin Development.
+## Setting up Kibana Plugin Development
 
 ### 1. Install NVM
 ``` bash
@@ -61,7 +64,7 @@ Then, open another console window and run the following to launch Kibana:
 ``` bash
 cd kibana/plugins/invex-parcoords
 nvm use
-NODE_OPTIONS="--max-old-space=8000" yarn snapshot 
+NODE_OPTIONS="--max-old-space=8000" yarn start 
 ```
 
 
