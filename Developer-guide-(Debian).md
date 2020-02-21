@@ -68,7 +68,7 @@ NODE_OPTIONS="--max-old-space=8000" yarn start
 
 ### 7. Building the plugin distributable
 
-(Use this in case you want to send this plugin to somebody, or install on any instance of Kibana.
+(Use this in case you want to send this plugin to somebody, or install it on any instance of Kibana.
 ``` bash
 cd kibana/plugins/invex-parcoords
 nvm use
