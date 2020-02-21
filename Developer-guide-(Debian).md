@@ -7,6 +7,7 @@
 1. [Download plugin sources](#4-download-plugin-sources)
 1. [Install dependencies](#5-install-dependencies)
 1. [Launch ElasticSearch and Kibana](#6-launch-elasticsearch-and-kibana)
+1. [Building the plugin distributable](#7-building-the-plugin-distributable)
 
 _note: this guide was tested on Debian installation. It may or may not work for other Linux distributions or other operation systems._
 
@@ -67,7 +68,15 @@ nvm use
 NODE_OPTIONS="--max-old-space=8000" yarn start 
 ```
 
+### 7. Building the plugin distributable
 
-
+(Use this in case you want to send this plugin to somebody, or install on any instance of Kibana.
+``` bash
+cd kibana/plugins/invex-parcoords
+nvm use
+yarn build
+```
+Your plugin will be located in `kibana/plugins/invex-parcoords/build` folder in a zip-archive.
+Please refer to this (todo) page for installation instructions.
 
 
