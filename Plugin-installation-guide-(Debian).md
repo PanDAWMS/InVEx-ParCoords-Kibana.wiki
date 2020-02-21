@@ -1,5 +1,3 @@
-# Plugin installation guide
-
 This page describes how to install a distributable of a plugin into a production instance of Kibana. For developer instructions see the [developer guide](Developer-guide-(Debian)).
 
 You may install the plugin either from a local storage (`file:///path/plugin.zip`) or from a web-hosted service (`http://example.com/plugin.zip`).
