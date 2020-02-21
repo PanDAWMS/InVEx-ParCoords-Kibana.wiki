@@ -75,6 +75,6 @@ nvm use
 yarn build
 ```
 Your plugin will be located in `kibana/plugins/invex-parcoords/build` folder in a zip-archive.
-Please refer to [[plugin installation guide|Plugin-installation-guide-(Debian)]] page for installation instructions.
+Please refer to [[plugin installation guide|Plugin-installation-guide-(Debian)]] for installation instructions.
 
 
