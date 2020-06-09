@@ -30,6 +30,7 @@ sudo apt-get update && sudo apt-get install yarn
 ``` bash
 git clone https://github.com/elastic/kibana.git kibana
 cd kibana
+nvm install
 ```
 
  (optional) Checkout a specific version of Kibana
